@@ -1,0 +1,3 @@
+"""
+EquilibriumGate core package initialization.
+"""
